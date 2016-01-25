@@ -26,4 +26,4 @@ I metadati sono informazioni non riferibili al contentuto vero e proprio dell'og
 | link            | url       | Url di accesso alla risorsa richiesta     | Sola lettura |
 
 ### Data
-
+Data la natura flessibile del content model di eZPublish è necessario ricavare la struttura della risorsa Data di un contenuto attravero la defizione della classe
