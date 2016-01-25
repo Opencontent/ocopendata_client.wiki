@@ -6,7 +6,6 @@
  * [Aggiornamento](https://github.com/Opencontent/ocopendata_client/wiki/OpenData-REST-API-versione-2#update)
  * [Cancellazione](https://github.com/Opencontent/ocopendata_client/wiki/OpenData-REST-API-versione-2#delete)
  * [Ricerca](https://github.com/Opencontent/ocopendata_client/wiki/OpenData-REST-API-versione-2#search)
-
  * [Classi](https://github.com/Opencontent/ocopendata_client/wiki/OpenData-REST-API-versione-2#classes)
  * [Sezioni](https://github.com/Opencontent/ocopendata_client/wiki/OpenData-REST-API-versione-2#sections)
  * [Stati](https://github.com/Opencontent/ocopendata_client/wiki/OpenData-REST-API-versione-2#states)
