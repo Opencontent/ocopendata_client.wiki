@@ -1,6 +1,5 @@
 ## Content
 
-Esempio
 ```json
 {
     metadata: {
@@ -17,10 +16,12 @@ Esempio
         published: "2007-11-19T14:54:46+01:00",
         modified: "2015-10-06T10:10:41+02:00",
         languages: [
-            "ita-IT"
+            "ita-IT",
+            "eng-GB"
         ],
         name: {
-            ita-IT: "Hello API world"
+            ita-IT: "Ciao mondo API",
+            eng-GB: "Hello API world"
         },
         parentNodes: [
             1
@@ -29,6 +30,57 @@ Esempio
     },
     data: {
         ita-IT: {
+            name: "Ciao mondo",
+            abstract: "Ecco un esempio di rappresentazione del Content",
+            body: "<p><strong>Questo</strong> è solo un esempio, avrei potuto usare un testo "Lorem ipsum" ma il mio capo avrebbe brontolato...</p>"
+            }
+            image: {
+                filename: "la_mia_immagine.jpg",
+                url: "http://domain.ltd/.../la_mia_immagine.jpg",
+                alt: "My awesome image"
+            },
+            file: {
+                filename: "il_mio_file.pdf",
+                url: "http://domain.ltd/.../il_mio_file.pdf"
+            },            
+            tags: [ 
+                "Una parola chiave",
+                "Un'altra parola chiave"            
+            ],
+            relations: [
+                {
+                    "id": ​418,
+                    "remoteId": "csvimport_frontpage_home_1323095886_0",
+                    "classIdentifier": "frontpage",
+                    "class": "http://domain.ltd/api/opendata/v2/classes/frontpage",
+                    "languages": [
+                        "ita-IT",
+                        "eng-GB"
+                    ],
+                    "name": {
+                        "ita-IT": "Una frontpage di esempio",
+                        "eng-GB": "Sample frontpage"
+                    },
+                    "link": "http://domain.ltd/api/opendata/v2/content/read/418"
+                },
+                {
+                    "id": ​365,
+                    "remoteId": "29cbe4e36f2e2a1d97fdc9edd5396c63",
+                    "classIdentifier": "article",
+                    "class": "http://domain.ltd/api/opendata/v2/classes/article",
+                    "languages": [
+                        "ita-IT",
+                        "eng-GB"
+                    ],
+                    "name": {
+                        "ita-IT": "Un articolo di esempio",
+                        "eng-GB": "Sample article",
+                    },
+                    "link": "http://domain.ltd/api/opendata/v2/content/read/​365"
+                }
+            ]
+        },
+        eng-GB: {
             name: "Hello API world",
             abstract: "Just a single content rapresentation",
             body: "<p><strong>This</strong> is an example of content: best not to use the text "Lorem ipsum" or else my boss gets angry</p>"
@@ -59,14 +111,27 @@ Esempio
                         "ita-IT": "Sample frontpage"
                     },
                     "link": "http://domain.ltd/api/opendata/v2/content/read/418"
-                ]
-            }
+                },
+                {
+                    "id": ​365,
+                    "remoteId": "29cbe4e36f2e2a1d97fdc9edd5396c63",
+                    "classIdentifier": "article",
+                    "class": "http://domain.ltd/api/opendata/v2/classes/article",
+                    "languages": [
+                        "ita-IT"
+                    ],
+                    "name": {
+                        "ita-IT": "Sample article"
+                    },
+                    "link": "http://domain.ltd/api/opendata/v2/content/read/​365"
+                }
+            ]
         }
     }
 }
 ```
 
-La risorsa contenuto raoppresenta il cuore delle API. Essa viene esposta come un oggetto composto da due proprietà che ne rappresentano i metadati e i dati veri e propri.
+La risorsa contenuto rappresenta il cuore delle API. Essa viene esposta come un oggetto composto da due proprietà che ne rappresentano i metadati e i dati veri e propri.
 
 | Identificatore| Tipo di dato  | Descrizione                                 |
 |:------------- |:---------------|:--------------------------------------------|
@@ -98,4 +163,5 @@ I metadati sono informazioni non riferibili al contentuto vero e proprio dell'og
 |:------------- |:---------------|:--------------------------------------------|
 | (Identificatore di lingua)      | object        | Rappresentazione degli attributi del contenuto |
 
-Data la natura flessibile del content model di eZPublish è necessario ricavare la struttura degli attributi risorsa Data di un contenuto attravero la defizione della classe attraverso l'url esposto in ```content.metadata.class```.
+La risorsa Data espone il contenuto informativo del Content per ciascuna traduzione disponibile. Ad ogni identificatore di lingua corrisponde da un oggetto chiave-valore dove ciascuna chiave è l'identificatore dell'attributo e ciascun valore è rappresentato da un tipo di dato primitivo o strutturato (vedi il paragrafo "Tipi di dato").
+Data la natura flessibile del content model di eZPublish è necessario ricavare la struttura degli attributi risorsa Data di un contenuto attravero la definizione della classe attraverso l'url esposto in ```content.metadata.class``` (vedi il paragrafo "Class").
