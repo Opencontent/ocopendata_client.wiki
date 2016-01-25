@@ -42,7 +42,25 @@ Esempio
                 filename: "awesome_attachment.pdf",
                 url: "http://domain.ltd/.../awesome_attachment.pdf"
             },            
-            tags: "ComunWeb"            
+            tags: [ 
+                "Test keyword",
+                "Other sample keyword"            
+            ],
+            relations: [
+                {
+                    "id": ​418,
+                    "remoteId": "csvimport_frontpage_home_1323095886_0",
+                    "classIdentifier": "frontpage",
+                    "class": "http://domain.ltd/api/opendata/v2/classes/frontpage",
+                    "languages": [
+                        "ita-IT"
+                    ],
+                    "name": {
+                        "ita-IT": "Sample frontpage"
+                    },
+                    "link": "http://domain.ltd/api/opendata/v2/content/read/418"
+                ]
+            }
         }
     }
 }
