@@ -1,5 +1,7 @@
 ## Content
 
+[Esempio di content in formato json](../blob/master/docs/example/content.json)
+
 La risorsa contenuto rappresenta il cuore delle API. Essa viene esposta come un oggetto composto da due proprietà che ne rappresentano i metadati e i dati veri e propri.
 
 | Identificatore| Tipo di dato  | Descrizione                                 |
