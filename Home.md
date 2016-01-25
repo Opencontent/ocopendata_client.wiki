@@ -15,5 +15,5 @@ Al momento è disponibile solamente **l'autenticazione [Basic](https://it.wikipe
 
 ## API di contenuto
  * [Rappresentazione delle risorse](https://github.com/Opencontent/ocopendata_client/wiki/Rappresentazione-delle-risorse)
- * [Lettura di un contenuto](https://github.com/Opencontent/ocopendata_client/wiki/Lettura)
- * [Ricerca di un contenuto](https://github.com/Opencontent/ocopendata_client/wiki/Ricerca)
+ * [Lettura di un contenuto](https://github.com/Opencontent/ocopendata_client/wiki/Lettura) ```GET /content/read/:ContentIdentifier```
+ * [Ricerca di un contenuto](https://github.com/Opencontent/ocopendata_client/wiki/Ricerca) ```GET /content/search/:Query```
