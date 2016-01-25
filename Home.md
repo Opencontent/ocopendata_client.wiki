@@ -13,7 +13,7 @@ Alcune richieste (soprattutto quelle non idempotenti) richiedono che il client e
 Al momento è disponibile solamente **l'autenticazione [Basic](https://it.wikipedia.org/wiki/Basic_access_authentication)**, è in roadmap l'implementazione del formato Oauth.
 
 
-## Content API 
+## API di contenuto
  * [Rappresentazione delle risorse](https://github.com/Opencontent/ocopendata_client/wiki/Rappresentazione-delle-risorse)
  * [Lettura di un contenuto](https://github.com/Opencontent/ocopendata_client/wiki/Lettura)
  * [Ricerca di un contenuto](https://github.com/Opencontent/ocopendata_client/wiki/Ricerca)
