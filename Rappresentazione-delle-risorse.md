@@ -1,11 +1,15 @@
 ## Contenuto
 
+La risorsa contenuto raoppresenta il cuore delle API. Essa viene esposta come un oggetto composto da due proprietà che ne rappresentano i metadati e i dati veri e propri.
+
 | Identificatore| Tipo di dato  | Descrizione                                 |
 |:------------- |:---------------|:--------------------------------------------|
 | [metadata](#metadata)      | object        | Rappresentazione dei metadati del contenuto |
-| data          | object        | Rappresentazione dei dati del contenuto     |
+| [data](#data)          | object        | Rappresentazione dei dati del contenuto     |
 
 ### Metadata
+
+I metadati sono informazioni non riferibili al contentuto vero e proprio dell'oggetto ma al suo contesto. Attraverso i metadati è possibile raggiungere informazioni utiliu per la ricerca quali l'identificativo unico della risorsa, la classe di contenuto utilizzata, le date di pubblicazione e di modifica...
 
 | Identificatore| Tipo di dato  | Descrizione                                 | Note |
 |:------------- |:---------------|:-----------------------------------------|:----|
@@ -20,3 +24,6 @@
 | name | hash | Array associativo del nome della risorsa per ciascuna traduzione disponibile | Sola lettura |
 | parentNodes            | array       | Array dei Id dei Nodi in cui è collocato l'oggetto informativo     | |
 | link            | url       | Url di accesso alla risorsa richiesta     | Sola lettura |
+
+### Data
+
