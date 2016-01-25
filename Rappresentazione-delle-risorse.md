@@ -2,7 +2,7 @@
 
 | Identificatore| Tipo di dato  | Descrizione                                 |
 |:------------- |:---------------|:--------------------------------------------|
-| metadata      | object        | Rappresentazione dei metadati del contenuto |
+| [metadata](./#metadata)      | object        | Rappresentazione dei metadati del contenuto |
 | data          | object        | Rappresentazione dei dati del contenuto     |
 
 ### Metadata
