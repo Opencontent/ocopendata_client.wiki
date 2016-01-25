@@ -1,13 +1,22 @@
 ## Contenuto
 
 | Identificatore| Tipo di dato  | Descrizione                                 |
-| ------------- |---------------| --------------------------------------------|
+|:------------- |:---------------|:--------------------------------------------|
 | metadata      | object        | Rappresentazione dei metadati del contenuto |
 | data          | object        | Rappresentazione dei dati del contenuto     |
 
 ### Metadata
 
-| Identificatore| Tipo di dato  | Descrizione                                 |
-| ------------- |---------------| --------------------------------------------|
-| id            | integer       | Id univoco del contenuto nel server API     |
-| remoteId      | string        | Rappresentazione dei dati del contenuto     |
+| Identificatore| Tipo di dato  | Descrizione                                 | Note |
+|:------------- |:---------------|:-----------------------------------------|:----|
+| id            | integer       | Id univoco del contenuto nel server API     | Sola lettura |
+| remoteId      | string        | Id univoco del contenuto nel server API impostato dal redattore o dal processo di importazione automatica: per design la sua lunghezza non può superare i 100 caratteri     | |
+| classIdentifier  | string       | Identificatore della classe di contenuto utilizzata dalla risorsa esposta     | |
+| sectionIdentifier            | string       | Identificatore della sezione utilizzata dalla risorsa esposta     | |
+| stateIdentifiers            | array       | Array degli identificatori di stato (nel formato <stategroup_identifier>.<state_identifier>  utilizzati dalla risorsa esposta   | |
+| published            | Date ISO 8601   | Data di pubblicazione del contenuto     | Sola lettura |
+| modified            | Date ISO 8601   | Data di ultima modifica del contenuto     | Sola lettura |
+| languages            | array   | Array degli identificatori di lingua delle traduzioni disponibili della risorsa esposta     | Sola lettura |
+| name | hash | Array associativo del nome della risorsa per ciascuna traduzione disponibile | Sola lettura |
+| parentNodes            | array       | Array dei Id dei Nodi in cui è collocato l'oggetto informativo     | |
+| link            | url       | Url di accesso alla risorsa richiesta     | Sola lettura |
