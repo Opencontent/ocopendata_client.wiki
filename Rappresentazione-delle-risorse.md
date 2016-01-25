@@ -163,5 +163,7 @@ I metadati sono informazioni non riferibili al contentuto vero e proprio dell'og
 |:------------- |:---------------|:--------------------------------------------|
 | (Identificatore di lingua)      | object        | Rappresentazione degli attributi del contenuto |
 
-La risorsa Data espone il contenuto informativo del Content per ciascuna traduzione disponibile. Ad ogni identificatore di lingua corrisponde da un oggetto chiave-valore dove ciascuna chiave è l'identificatore dell'attributo e ciascun valore è rappresentato da un tipo di dato primitivo o strutturato (vedi il paragrafo "Tipi di dato").
-Data la natura flessibile del content model di eZPublish è necessario ricavare la struttura degli attributi risorsa Data di un contenuto attravero la definizione della classe attraverso l'url esposto in ```content.metadata.class``` (vedi il paragrafo "Class").
+La risorsa Data espone il contenuto informativo del Content per ciascuna traduzione disponibile. Ad ogni identificatore di lingua corrisponde da un oggetto chiave-valore dove ciascuna chiave è l'identificatore dell'attributo e ciascun valore è rappresentato da un tipo di dato primitivo o strutturato (vedi il paragrafo "[Tipi di dato](#types)").
+Data la natura flessibile del content model di eZPublish è necessario ricavare la struttura degli attributi risorsa Data di un contenuto attravero la definizione della classe attraverso l'url esposto in ```content.metadata.class``` (vedi il paragrafo "[Class](#class)").
+
+#### Tipi di dato
