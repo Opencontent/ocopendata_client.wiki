@@ -1,6 +1,6 @@
 ## Ricerca di un contenuto
 
-```GET content/search/$Query```
+```GET geo/search/$Query```
 
 La risposta in geoJSON è un oggetto [FeatureCollection](http://geojson.org/geojson-spec.html#feature-collection-objects)
 
