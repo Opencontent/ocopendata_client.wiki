@@ -38,3 +38,15 @@ La risorsa Data espone il contenuto informativo del Content per ciascuna traduzi
 Data la natura flessibile del content model di eZPublish è necessario ricavare la struttura della risorsa Data attravero la definizione della classe raggiungibile dall'url esposto in ```content.metadata.class``` (vedi il paragrafo "[Class](#class)").
 
 #### Tipi di dato
+todo
+
+## SearchResults
+| Identificatore| Tipo di dato  | Descrizione                                 |
+|:------------- |:---------------|:--------------------------------------------|
+| query      | string        | Stringa di ricerca |
+| nextPageQuery          | string|null        | Stringa per ricevere la pagina successiva dei risultati      |
+| totalCount      | integer        | Numero totale di contenuti ottenuti dalla ricerca |
+| searchHits      | Array di [Content](https://github.com/Opencontent/ocopendata_client/wiki/Rappresentazione-delle-risorse#content) | [Feature](http://geojson.org/geojson-spec.html#feature-collection-objects)        | Risultati della ricerca |
+
+## Class
+todo
