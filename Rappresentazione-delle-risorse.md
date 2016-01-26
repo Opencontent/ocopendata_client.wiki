@@ -46,7 +46,7 @@ todo
 | query      | string        | Stringa di ricerca |
 | nextPageQuery          | string|null        | Stringa per ricevere la pagina successiva dei risultati      |
 | totalCount      | integer        | Numero totale di contenuti ottenuti dalla ricerca |
-| searchHits      | Array di [Content](https://github.com/Opencontent/ocopendata_client/wiki/Rappresentazione-delle-risorse#content) | [Feature](http://geojson.org/geojson-spec.html#feature-collection-objects)        | Risultati della ricerca |
+| searchHits      | Array di [Content](https://github.com/Opencontent/ocopendata_client/wiki/Rappresentazione-delle-risorse#content) / [Feature](http://geojson.org/geojson-spec.html#feature-collection-objects)        | Risultati della ricerca |
 
 ## Class
 todo
