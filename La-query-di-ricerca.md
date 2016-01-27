@@ -1,5 +1,3 @@
-## La query di ricerca
-
 Per eseguire una query occorre specificare una stringa di ricerca Query.
 
 La Query viene effettuata attraverso i **filtri** e i **parametri**.
