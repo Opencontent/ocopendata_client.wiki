@@ -12,7 +12,7 @@ Ad esempio:
 In questo esempio, il campo è "titolo", l'operatore è "=" e il valore è "'Mercatino di Natale'".
 Si sta chiedendo al motore di ricerca di restituire tutti i contenuti che hanno un attributo il cui è identificatore "titolo" contiene il valore 'Mercatino di Natale'.
 
-## Operatori
+### Operatori per i filtri
 Operatore | Tipo di valore atteso | Esempio
 ------------- | ------------- | -------------
 =  | Stringa compresa tra apici  | titolo = 'Nel mezzo del cammin'
