@@ -1,6 +1,6 @@
 # Benvenuto nel wiki di Opencontent OpenData REST API Client
 
-Le OpenData API offrono l'accesso in lettura e scrittura dei contenuti, l'accesso alla definizione delle classi e l'accesso all'elenco delle sezioni e degli stati dei contenuti.
+Le OpenData API offrono l'accesso in lettura e - a breve - in scrittura dei contenuti, l'accesso alla definizione delle classi e l'accesso all'elenco delle sezioni e degli stati dei contenuti.
 
 ## Accesso alle API
 E' possibile accedere alle API attraverso una richiesta HTTP al server API. Il server restituirà la risorsa richiesta con uno status code HTTP coerente con il risultato della richiesta fatta.
