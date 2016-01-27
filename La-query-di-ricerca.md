@@ -21,7 +21,7 @@ Operatore | Tipo di valore atteso | Esempio
 !=  | Stringa compresa tra apici  | titolo != 'Nel mezzo del cammin'
 in e la sua negazione !=  | Array di stringhe  | titolo in ['Nel mezzo del cammin di nostra vita','La gloria di colui che tutto move']
 contains e la sua negazione !contains  | Array di stringhe  | titolo contains ['Nel mezzo del cammin di nostra vita','La gloria di colui che tutto move']
-range e la sua negazione !range   | Array di 2 stringhe  | from_time range [2014-01-01,2014-31-12]
+range e la sua negazione !range   | Array di 2 stringhe  | from_time range [2014-01-01,2014-12-31]
 
 L'operatore "contains" produce in AND logico: tutti i titoli che contengono le stringhe 'Nel mezzo del cammin di nostra vita' e 'La gloria di colui che tutto move' contemporaneamente.
 
